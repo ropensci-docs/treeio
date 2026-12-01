@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "61e597eea230e6a51f2bf8d722379a4a5981edbd",
+    "author": "Guangchuang Yu <guangchuangyu@gmail.com>",
+    "time": "2026-12-01T15:46:40Z",
+    "files": 10,
+    "merge": false,
+    "message": "correct dendro branch\n"
+  },
+  "repo": "https://github.com/YuLab-SMU/treeio",
+  "pkg": "treeio",
+  "time": "2026-12-01T16:27:55Z"
+}
